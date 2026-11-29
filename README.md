@@ -14,5 +14,6 @@ Bigger builds where I plan and test, and AI writes most of the code.
 
 | | |
 |---|---|
-| **[FileSwipe](https://github.com/thiernoyunus/FileSwipe)**<br>Swipe through messy Mac folders to keep or trash files | **[quran-app](https://github.com/thiernoyunus/quran-app)**<br>Quran reader with the 17-line Mushaf page view |
-| **[arabic-calligraphy](https://github.com/thiernoyunus/arabic-calligraphy)**<br>Practice Arabic writing and calligraphy in the browser | **[esp32-chatgpt-voice-mode](https://github.com/thiernoyunus/esp32-chatgpt-voice-mode)**<br>A voice assistant on a tiny watch, talking to my Mac |
+| **[openOpusClip](https://github.com/thiernoyunus/openOpusClip)**<br>Free and open-source AI clipping app | **[record-idevice](https://github.com/thiernoyunus/record-idevice)**<br>Record and mirror an iPhone or iPad screen on your Mac, with camera and audio |
+| **[qasim](https://github.com/thiernoyunus/qasim)**<br>A character-driven focus companion for macOS | **[applevision](https://github.com/thiernoyunus/applevision)**<br>Turn scanned Arabic pages and PDFs into text you can copy and search |
+| **[arabic-calligraphy](https://github.com/thiernoyunus/arabic-calligraphy)**<br>Practice Arabic writing and calligraphy in the browser | **[FileSwipe](https://github.com/thiernoyunus/FileSwipe)**<br>Swipe through messy Mac folders to keep or trash files |
