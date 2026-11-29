@@ -47,7 +47,7 @@ def main():
         tw = len(label) * 9 + 12
         parts.append(
             f'<circle{cls} cx="{x}" cy="{y}" r="29" fill="#000" stroke="{ring}" stroke-width="4"/>'
-            + icon(name, x - 15, y - 15, 30, state == "lock" and name != "flag")  # the goal stays gold
+            + icon(name, x - 15, y - 15, 30, state == "lock")
             + f'<rect x="{x - tw / 2}" y="{y + 38}" width="{tw}" height="20" rx="4" fill="#000" fill-opacity=".65"/>'
             + f'<text x="{x}" y="{y + 53}" fill="{text}" font-size="9" text-anchor="middle">{label}</text>'
         )
