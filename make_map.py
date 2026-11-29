@@ -16,7 +16,7 @@ STOPS = [  # (label, icon file) in course order
     ("HTML", "html5"), ("CSS", "css"), ("JAVASCRIPT", "javascript"), ("GIT", "git"),
     ("ACCESSIBILITY", "a11y"), ("RESPONSIVE", "responsive"), ("APIS", "api"), ("AI", "openai"),
     ("NODE.JS", "nodedotjs"), ("SQL", "sql"), ("EXPRESS", "express"), ("REACT", "react"),
-    ("TESTING", "testing"), ("TYPESCRIPT", "typescript"), ("NEXT.JS", "nextdotjs"), ("GET HIRED", "trophy"),
+    ("TESTING", "testing"), ("TYPESCRIPT", "typescript"), ("NEXT.JS", "nextdotjs"), ("FULL-STACK", "flag"),
 ]
 
 W, TOP = 840, 170                      # picture width, where the map starts
