@@ -8,11 +8,12 @@
 
 </div>
 
+
 I ship a lot of open-source projects and [make videos teaching Muslims how to use AI](https://www.youtube.com/@aiwithyunus). Senior vibe coder by day, full-stack apprentice by night: I'm learning to write every line myself on the Scrimba Fullstack Path. This map moves every time I finish a module.
 
 ### Side quests · co-op with AI
 
-Bigger builds where I plan and test, and Claude Code writes most of the code.
+Bigger builds where I plan and test, and AI writes most of the code.
 
 | | |
 |---|---|
