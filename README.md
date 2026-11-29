@@ -7,13 +7,3 @@ I ship a lot of open-source projects and [make videos teaching Muslims how to us
 <img src="road.svg" width="100%" alt="Yunus's road to full-stack: a game map of the Scrimba Fullstack Path, 53% done, now on Express.js">
 
 </div>
-
-### Side quests · co-op with AI
-
-Bigger builds where I plan and test, and AI writes most of the code.
-
-| | |
-|---|---|
-| **[openOpusClip](https://github.com/thiernoyunus/openOpusClip)**<br>Free and open-source AI clipping app | **[record-idevice](https://github.com/thiernoyunus/record-idevice)**<br>Record and mirror an iPhone or iPad screen on your Mac, with camera and audio |
-| **[qasim](https://github.com/thiernoyunus/qasim)**<br>A character-driven focus companion for macOS | **[applevision](https://github.com/thiernoyunus/applevision)**<br>Turn scanned Arabic pages and PDFs into text you can copy and search |
-| **[arabic-calligraphy](https://github.com/thiernoyunus/arabic-calligraphy)**<br>Practice Arabic writing and calligraphy in the browser | **[FileSwipe](https://github.com/thiernoyunus/FileSwipe)**<br>Swipe through messy Mac folders to keep or trash files |
